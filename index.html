@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="imgs/logo.png" alt="">
+
+        <nav>
+            <a href="#visao-geral">Visão geral</a>
+            <a href="#receitas">Receitas</a>
+            <a href="#despesas">Despesas</a>
+            <a href="#historico">Histórico</a>
+        </nav>
+
+        <a href="https://github.com/VitoriaSousaGomes" class="btn-extra" target="_blank">Saiba Mais</a>
+    </header>
+
+    <main>
+        <h1>Controle Financeiro</h1>
+        <p>Organize suas receitas, acompanhe suas despesas e tenha controle do seu dinheiro.</p>
+        <section id="visao-geral">
+            <div class="resumo-cards">
+                <div class="card-resumo">
+                    <h3>Receitas</h3>
+                    <p class="valor-resumo total-receitas">R$ 0</p>
+                </div>
+                <div class="card-resumo">
+                    <h3>Despesas</h3>
+                    <p class="valor-resumo total-despesas">R$ 0</p>
+                </div>
+                <div class="card-resumo">
+                    <h3>Saldo disponível</h3>
+                    <p class="valor-resumo saldo total-saldo">R$ 0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-receita" id="receitas">
+            <h2>Cadastrar receita</h2>
+            <form class="form-receita">
+                <label for="valor-receita">Valor da receita (R$)</label>
+                <input type="number" name="valor-receita" id="valor-receita" required min="0.01" step="0.01">
+                <button class="btn-receita" type="submit">Salvar Receita</button>
+            </form>
+        </section>
+
+        <section class="secao-despesa" id="despesas">
+            <h2>Cadastrar despesa</h2>
+            <form class="form-despesa">
+                <label for="nome">Nome da despesa</label>
+                <input type="text" name="nome" id="nome" required placeholder="Ex: Conta de energia">
+
+                <label for="valor">Valor (R$)</label>
+                <input type="number" name="valor" id="valor" required placeholder="Ex: 150,00" min="0.01" step="0.01">
+
+                <label for="categoria">Categoria</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="" disabled selected>Selecione uma categoria</option>
+                    <option value="alimentacao">Alimentação</option>
+                    <option value="transporte">Transporte</option>
+                    <option value="moradia">Moradia</option>
+                    <option value="saude">Saúde</option>
+                    <option value="educacao">Educação</option>
+                    <option value="lazer">Lazer</option>
+                    <option value="outros">Outros</option>
+                </select>
+
+                <label for="data">Data</label>
+                <input type="date" name="data" id="data" required>
+
+                <label for="descricao">Descrição</label>
+                <textarea id="descricao" name="descricao"></textarea>
+
+                <button type="submit" class="btn-salvar">Salvar despesa</button>
+            </form>
+        </section>
+        <section class="secao-historico" id="historico">
+            <h2>Histórico de despesas</h2>
+            <select name="filtro-categoria" id="filtro-categoria">
+                <option value="">Todas as categorias</option>
+                <option value="alimentacao">Alimentação</option>
+                <option value="transporte">Transporte</option>
+                <option value="moradia">Moradia</option>
+                <option value="saude">Saúde</option>
+                <option value="educacao">Educação</option>
+                <option value="lazer">Lazer</option>
+                <option value="outros">Outros</option>
+            </select>
+                    
+            <div class="lista-despesas">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Controle de Gastos Pessoais</p>
+    </footer>
+
+    <script src="script.js" ></script>
+</body>
+</html>

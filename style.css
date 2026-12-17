@@ -1,0 +1,283 @@
+:root {
+    --cor-principal: #29263F;
+    --cor-fundo: #F5F4FA;
+    --cor-destaque: #9B8AFB;
+    --cor-texto: #17152B;
+    --font-family: 'inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    background: #F3F3F3;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: 16px;
+    color: var(--cor-texto);
+    line-height: 1.5;
+}
+
+header {
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    height: 60px;
+    padding: 20px;
+    margin: 10px 20px;
+    border-radius: 15px;
+}
+
+header img {
+    width: 160px;
+}
+
+nav {
+    background-color: #F3F3F3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border-radius: 15px;
+    gap: 35px;
+    margin: 0 auto;
+}
+
+nav a {
+    font-family: var(--font-family);
+    font-size: 12px;
+    text-decoration: none;
+    color: #17152B;
+    border: 1px solid transparent;
+    padding: 5px 5px;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    border-color: white;
+    background-color: white;
+}
+
+.btn-extra {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 10px;
+    width: 120px;
+    height: 40px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+main h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+main > p {
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 4px;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 28px;
+}
+
+.resumo-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card-resumo {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border-radius: 16px;
+    border: 1px solid #EAE8F2;
+    box-shadow: 0px 4px 15px rgba(41, 38, 63, 0.05);
+}
+
+.valor-resumo {
+    font-family: var(--font-family);
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.total-despesas {
+    color: rgb(213, 11, 11);
+}
+
+.saldo {
+    color: green;
+}
+
+.secao-despesa,
+.secao-receita {
+    margin-top: 40px;
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.form-despesa,
+.form-receita {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    font-family: var(--font-family);
+    font-size: 16px;
+}
+
+.form-despesa > input,
+.form-despesa > select, 
+.form-despesa > textarea,
+.form-receita > input {
+    width: 100%;
+    font-family: var(--font-family);
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #DCDCE5;
+}
+
+.btn-salvar,
+.btn-receita {
+    background-color: var(--cor-principal);
+    color: white;
+    font-family: var(--font-family);
+    font-size: 16px;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-receita:hover {
+    transform: translateY(-2px);
+}
+
+.btn-salvar:hover {
+    transform: translateY(-2px);
+}
+
+.secao-historico {
+    margin-top: 40px;
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 17px -1px rgba(0, 0, 0, 0.208);
+}
+
+.secao-historico h2 {
+    font-family: var(--font-family);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--cor-principal);
+}
+
+.lista-despesas {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.info-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-principal h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.info-principal p {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--cor-principal);
+}
+
+.detalhes-despesa p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #777777;
+    margin-top: 8px;
+}
+
+.btn-excluir {
+    background-color: #F5F4FA;
+    color: #29263F;
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-excluir:hover {
+    background-color: #E5E3EF;
+}
+
+footer {
+    background-color: var(--cor-principal);
+    color: white;
+    font-family: var(--font-family);
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        flex-direction: column;
+        gap: 0;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+
+    header img {
+        margin-bottom: -25px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        margin: 0;
+        gap: 10px;
+        transition: all 0.3s ease;
+    }
+
+    .btn-extra {
+        margin-bottom: -10px;
+        width: 100%;
+    }
+
+    .resumo-cards {
+        grid-template-columns: 1fr;
+        transition: all 0.3s ease;
+    }
+}

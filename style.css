@@ -280,4 +280,8 @@ footer {
         grid-template-columns: 1fr;
         transition: all 0.3s ease;
     }
+
+    main {
+        text-align: center;
+    }
 }
